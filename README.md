@@ -38,3 +38,14 @@ brew upgrade --cask t3code-knightley
 
 If you installed an earlier version directly from a DMG, use the new installer
 once to get the Knightley update feed.
+
+## playsound
+
+Play a macOS system sound in the background.
+
+```sh
+brew install williamconnolly/tap/playsound
+playsound Glass
+```
+
+Run `playsound` without an argument to play Funk.
