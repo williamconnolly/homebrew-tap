@@ -2,7 +2,7 @@
 
 Homebrew packages for tools distributed through [willc.sh](https://willc.sh).
 
-## T3 Code Will
+## T3 Code (Knightley)
 
 Requires an Apple Silicon Mac running macOS Ventura or later.
 
