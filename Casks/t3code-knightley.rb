@@ -1,6 +1,6 @@
 cask "t3code-knightley" do
-  version "0.2.2"
-  sha256 "08f31f234eefb0d1177fbb7ff85c9ba4901c4c797b951afaa171eedf553db66a"
+  version "0.2.3"
+  sha256 "0b8cc00a6a734deed5670c89b27854a9f31112e5160edc7545f93d25bcff65d4"
 
   url "https://github.com/williamconnolly/t3code/releases/download/knightley-v#{version}/t3code-knightley-#{version}-arm64.dmg"
   name "T3 Code (Knightley)"
